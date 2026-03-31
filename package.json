@@ -30,7 +30,6 @@
     "ai-toolkit"
   ],
   "extensionDependencies": [
-    "github.copilot",
     "github.copilot-chat"
   ],
   "contributes": {
