@@ -1,0 +1,59 @@
+{
+  "name": "mb-al-ai-toolkit",
+  "displayName": "MB AL AI Toolkit (Light)",
+  "description": "Copilot Chat prompts, instructions, skills, and agents for AL development in Business Central.",
+  "version": "0.1.0",
+  "publisher": "mbaic",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mbaic/mb-al-ai-toolkit"
+  },
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "AI",
+    "Chat",
+    "Other"
+  ],
+  "keywords": [
+    "business-central",
+    "al",
+    "dynamics-365",
+    "copilot",
+    "prompts",
+    "instructions",
+    "agent-skills",
+    "custom-agents",
+    "ai-toolkit"
+  ],
+  "extensionDependencies": [
+    "github.copilot",
+    "github.copilot-chat"
+  ],
+  "contributes": {
+    "chatPromptFiles": [
+      { "path": "./prompts/al-docs-code.prompt.md" },
+      { "path": "./prompts/al-refactor-code.prompt.md" },
+      { "path": "./prompts/al-review-code.prompt.md" },
+      { "path": "./prompts/al-unit-tests.prompt.md" }
+    ],
+    "chatInstructions": [
+      {
+        "path": "./instructions/al-best-practices.instructions.md",
+        "when": "resourceExtname == .al"
+      },
+      {
+        "path": "./instructions/general.instructions.md"
+      }
+    ],
+    "chatSkills": [
+      { "path": "./skills/al-sortrecordref" }
+    ],
+    "chatAgents": [
+      { "path": "./agents/al-fast.agent.md" }
+    ]
+  }
+}

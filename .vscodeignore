@@ -1,0 +1,12 @@
+.vscode/**
+.git/**
+.github/**
+*.md
+!README.md
+!CHANGELOG.md
+!prompts/**/*.md
+!instructions/**/*.md
+!skills/**/*.md
+!agents/**/*.md
+node_modules/**
+IMPLEMENTATION_PLAN.md
